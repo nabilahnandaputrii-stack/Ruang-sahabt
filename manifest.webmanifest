@@ -1,0 +1,18 @@
+{
+  "name": "Ruang Sahabat BK",
+  "short_name": "Ruang BK",
+  "description": "Layanan Bimbingan dan Konseling sekolah yang rahasia bagi siswa untuk bercerita, menenangkan pikiran, dan merancang studi lanjut.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1b8a78",
+  "theme_color": "#1b8a78",
+  "icons": [
+    {
+      "src": "assets/img/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

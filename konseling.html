@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="description" content="Konseling dan Jadwal Ruang Sahabat BK: pilih bidang konseling, jadwalkan sesi privat atau anonim, baca FAQ, dan akses bantuan darurat." />
+  <meta name="theme-color" content="#1b8a78" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f2d29" media="(prefers-color-scheme: dark)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="Konseling &amp; Jadwal | Ruang Sahabat BK" />
+  <meta property="og:description" content="Pilih bidang pendampingan, jadwalkan sesi konseling tatap muka atau anonim, dan akses bantuan darurat." />
+  <meta property="og:image" content="assets/img/bk-karir.jpg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Konseling &amp; Jadwal | Ruang Sahabat BK</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
+  <script src="js/theme-init.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="Ruang Sahabat BK Beranda">
+        <span class="wordmark-title">Ruang Sahabat<em>.</em></span>
+        <span class="wordmark-tag">BK / KONSELING</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="index.html">Beranda</a>
+        <a href="konseling.html" class="is-active" aria-current="page">Konseling</a>
+        <a href="artikel.html">Pustaka</a>
+        <a href="tentang.html">Tentang Kami</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="search-trigger"
+          id="searchToggle"
+          aria-label="Buka panel pencarian"
+          aria-expanded="false"
+          title="Cari panduan atau layanan (/)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <span class="search-trigger-label">Cari</span>
+        </button>
+
+        <button
+          type="button"
+          class="theme-pill"
+          id="themeToggle"
+          aria-label="Ganti tema Pagi atau Malam"
+          title="Ganti tema Pagi / Malam"
+        >
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span class="theme-label" id="themeLabel">Malam</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-meta-bar">
+          <p class="section-kicker">Layanan Konseling &amp; Penjadwalan</p>
+          <div class="hero-status-chip">
+            <span class="status-live" data-office-status>
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-office-text>Jadwal Layanan BK</span>
+            </span>
+            <span class="mono-data">Sen–Jum · 08.00–14.30 WIB</span>
+          </div>
+        </div>
+
+        <div class="library-masthead">
+          <h1 class="hero-headline">
+            Jadwalkan sesi, <em>dengan ritmemu sendiri.</em>
+          </h1>
+          <p class="hero-lead">
+            Pilih bidang pendampingan yang paling sesuai dengan kebutuhanmu, kirim pesan secara privat maupun anonim, atau baca jawaban atas pertanyaan yang paling sering ditanyakan siswa.
+          </p>
+        </div>
+
+        <nav class="page-subnav" aria-label="Bagian di halaman ini">
+          <span class="section-meta">Di halaman ini:</span>
+          <a href="#konselor" class="subnav-pill">01 · Bidang Konseling</a>
+          <a href="#janji-temu" class="subnav-pill">02 · Formulir &amp; Tiket</a>
+          <a href="#faq" class="subnav-pill">03 · FAQ</a>
+          <a href="#bantuan" class="subnav-pill subnav-pill-urgent">04 · Bantuan Darurat</a>
+        </nav>
+      </div>
+    </section>
+
+    <section id="konselor" class="section section-sand">
+      <div class="container">
+        <div class="editorial-header">
+          <div>
+            <span class="section-kicker">01 / Bidang Konseling</span>
+            <h2 class="section-title">Pilih ruang pendampingan yang <em>paling sesuai.</em></h2>
+          </div>
+          <p class="editorial-intro">
+            Pilih salah satu bidang di bawah untuk langsung mengisinya ke formulir janji temu, atau biarkan kami pilihkan yang paling cocok.
+          </p>
+        </div>
+
+        <div class="counselor-grid">
+          <article class="counselor-card" data-days="1,2,3">
+            <div class="counselor-art">
+              <img
+                src="assets/img/bk-pribadi.jpg"
+                alt="Ilustrasi sesi konseling pribadi antara siswa dan konselor di Ruang Sahabat BK"
+                width="1344"
+                height="756"
+                loading="lazy"
+              />
+              <span class="art-monogram" aria-hidden="true">BK-01</span>
+            </div>
+
+            <div class="counselor-body">
+              <div class="counselor-meta-top">
+                <span class="counselor-role">Bidang Pribadi</span>
+                <span class="availability-pill" data-availability>Cek Jadwal</span>
+              </div>
+              <h3>Konselor Pribadi &amp; Emosi</h3>
+              <p class="counselor-bio">Fokus pada konseling pribadi, pengelolaan emosi, kecemasan, kelelahan belajar, dan kesehatan mental remaja.</p>
+              <div class="counselor-schedule">SENIN–RABU · 08.00–14.30 WIB</div>
+              <button
+                type="button"
+                class="btn btn-outline btn-full select-counselor-btn"
+                data-counselor="Konselor Pribadi & Emosi"
+                data-service="Konseling Individu"
+              >
+                Pilih Bidang Pribadi
+              </button>
+            </div>
+          </article>
+
+          <article class="counselor-card" data-days="2,3,4,5">
+            <div class="counselor-art">
+              <img
+                src="assets/img/bk-karir.jpg"
+                alt="Ilustrasi bimbingan karir dan perencanaan studi lanjut bersama konselor BK"
+                width="1248"
+                height="832"
+                loading="lazy"
+              />
+              <span class="art-monogram" aria-hidden="true">BK-02</span>
+            </div>
+
+            <div class="counselor-body">
+              <div class="counselor-meta-top">
+                <span class="counselor-role">Bidang Karir</span>
+                <span class="availability-pill" data-availability>Cek Jadwal</span>
+              </div>
+              <h3>Konselor Karir &amp; Studi Lanjut</h3>
+              <p class="counselor-bio">Mendampingi peminatan, strategi SNBP/SNBT, pemilihan jurusan kuliah, portofolio, dan informasi beasiswa.</p>
+              <div class="counselor-schedule">SELASA–JUMAT · 08.00–14.30 WIB</div>
+              <button
+                type="button"
+                class="btn btn-outline btn-full select-counselor-btn"
+                data-counselor="Konselor Karir & Studi Lanjut"
+                data-service="Karir & Studi Lanjut"
+              >
+                Pilih Bidang Karir
+              </button>
+            </div>
+          </article>
+
+          <article class="counselor-card" data-days="1,2,3,4">
+            <div class="counselor-art">
+              <img
+                src="assets/img/bk-sosial.jpg"
+                alt="Ilustrasi bimbingan kelompok sosial dan belajar bersama konselor dan teman sebaya"
+                width="1200"
+                height="900"
+                loading="lazy"
+              />
+              <span class="art-monogram" aria-hidden="true">BK-03</span>
+            </div>
+
+            <div class="counselor-body">
+              <div class="counselor-meta-top">
+                <span class="counselor-role">Bidang Sosial</span>
+                <span class="availability-pill" data-availability>Cek Jadwal</span>
+              </div>
+              <h3>Konselor Sosial &amp; Belajar</h3>
+              <p class="counselor-bio">Membantu isu relasi sebaya, adaptasi lingkungan sekolah, pencegahan perundungan, dan strategi gaya belajar.</p>
+              <div class="counselor-schedule">SENIN–KAMIS · 08.00–14.30 WIB</div>
+              <button
+                type="button"
+                class="btn btn-outline btn-full select-counselor-btn"
+                data-counselor="Konselor Sosial & Belajar"
+                data-service="Bimbingan Kelompok"
+              >
+                Pilih Bidang Sosial
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="janji-temu" class="section">
+      <div class="container">
+        <div class="editorial-header">
+          <div>
+            <span class="section-kicker">02 / Tulis Pesanmu</span>
+            <h2 class="section-title">Formulir janji temu &amp; <em>amplop tertutup.</em></h2>
+          </div>
+          <p class="editorial-intro">
+            Isi seperlunya saja. Jika belum siap menyebutkan nama, aktifkan Amplop Tertutup (Mode Anonim).
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <form id="bookingForm" class="letter-form" novalidate>
+            <div class="os-bar" aria-hidden="true">
+              <span class="os-dots"><span></span><span></span><span></span></span>
+              <span class="os-bar-title">FORMULIR_KONSELING.BK</span>
+            </div>
+            <div class="letter-form-body">
+            <div class="envelope-toggle">
+              <label class="switch-label" for="anonMode">
+                <input type="checkbox" id="anonMode" name="anonMode" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span>
+                  <strong>Kirim dalam Amplop Tertutup (Mode Anonim)</strong>
+                  <small>Identitasmu tidak perlu dicantumkan; cukup simpan kode tiketmu.</small>
+                </span>
+              </label>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <div class="form-row">
+              <div class="form-group" id="nameFieldGroup">
+                <label for="nama">Nama Lengkap <span class="req">*</span></label>
+                <input type="text" id="nama" name="nama" maxlength="100" placeholder="Tulis namamu di sini" autocomplete="name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="status">Kelas / Status <span class="req" id="statusReq">*</span></label>
+                <input type="text" id="status" name="status" maxlength="80" placeholder="Misal: XI IPA 2 atau Orang Tua" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="jenisLayanan">Jenis Layanan <span class="req">*</span></label>
+                <select id="jenisLayanan" name="jenisLayanan" required>
+                  <option value="">Pilih layanan...</option>
+                  <option value="Konseling Individu">Konseling Individu</option>
+                  <option value="Bimbingan Kelompok">Bimbingan Kelompok</option>
+                  <option value="Karir & Studi Lanjut">Karir &amp; Studi Lanjut</option>
+                  <option value="Konsultasi Orang Tua">Konsultasi Orang Tua</option>
+                  <option value="Curhat / Aduan Anonim">Curhat / Aduan Anonim</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="pilihKonselor">Bidang Konselor</label>
+                <select id="pilihKonselor" name="pilihKonselor">
+                  <option value="Pilihkan Bidang Terbaik">Pilihkan Bidang Terbaik</option>
+                  <option value="Konselor Pribadi & Emosi">Konselor Pribadi &amp; Emosi</option>
+                  <option value="Konselor Karir & Studi Lanjut">Konselor Karir &amp; Studi Lanjut</option>
+                  <option value="Konselor Sosial & Belajar">Konselor Sosial &amp; Belajar</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tanggal">Tanggal Pilihan <span class="req">*</span></label>
+                <input type="date" id="tanggal" name="tanggal" required />
+              </div>
+
+              <div class="form-group">
+                <label for="waktu">Slot Waktu <span class="req">*</span></label>
+                <select id="waktu" name="waktu" required>
+                  <option value="">Pilih jam...</option>
+                  <option value="08.30 WIB">08.30 WIB (Pagi)</option>
+                  <option value="10.00 WIB">10.00 WIB (Istirahat 1)</option>
+                  <option value="11.30 WIB">11.30 WIB (Siang)</option>
+                  <option value="13.00 WIB">13.00 WIB (Setelah Pulang)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <fieldset class="form-group fieldset-reset">
+                <legend>Metode Sesi</legend>
+                <div class="radio-pills">
+                  <label class="pill-option">
+                    <input type="radio" name="metode" value="Tatap Muka (Ruang BK)" checked />
+                    <span>Tatap Muka</span>
+                  </label>
+                  <label class="pill-option">
+                    <input type="radio" name="metode" value="Online (Chat / Video)" />
+                    <span>Online</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <fieldset class="form-group fieldset-reset">
+                <legend>Tingkat Urgensi</legend>
+                <div class="radio-pills">
+                  <label class="pill-option">
+                    <input type="radio" name="urgensi" value="Normal" checked />
+                    <span>Normal</span>
+                  </label>
+                  <label class="pill-option pill-urgent">
+                    <input type="radio" name="urgensi" value="Segera" />
+                    <span>Butuh Segera</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="topik">Topik Singkat yang Ingin Dibahas <span class="req">*</span></label>
+                <span class="char-count" id="charCount">0 / 500</span>
+              </div>
+              <textarea id="topik" name="topik" rows="4" maxlength="500" placeholder="Ceritakan sedikit hal yang sedang kamu hadapi atau ingin diskusikan..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-full">
+              Kirim &amp; Dapatkan Kode Tiket
+            </button>
+            </div>
+          </form>
+
+          <aside class="ticket-tray" aria-label="Riwayat Tiket Lokal">
+            <div class="tray-header">
+              <div>
+                <span class="section-kicker">Tiket Tersimpan</span>
+                <h3>Riwayat di Perangkatmu</h3>
+                <p class="tray-sub">Hanya tersimpan lokal di browser ini demi privasimu.</p>
+              </div>
+              <span class="tray-count" id="historyCount">0</span>
+            </div>
+
+            <div id="historyList" class="ticket-list">
+              <!-- Rendered by JS -->
+            </div>
+            <noscript>
+              <p class="noscript-note">Aktifkan JavaScript untuk menyimpan riwayat tiket konseling dan menggunakan validasi formulir otomatis.</p>
+            </noscript>
+
+            <div class="tray-footer" id="historyFooter" hidden>
+              <button type="button" class="btn-clear-privacy" id="clearHistoryBtn">
+                Hapus Semua Riwayat (Privasi)
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-sand">
+      <div class="container faq-split">
+        <div class="faq-sticky">
+          <span class="section-kicker">03 / Pertanyaan Umum</span>
+          <h2 class="section-title">Hal-hal yang sering bikin <em>ragu</em> sebelum ke BK.</h2>
+          <p class="editorial-intro">
+            Wajar kalau masih merasa canggung untuk pertama kali datang. Berikut jawaban atas hal yang paling sering ditanyakan siswa.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" id="faq-q-1" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Apakah cerita saya benar-benar dirahasiakan?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-panel-1" role="region" aria-labelledby="faq-q-1" aria-hidden="true">
+              <div class="faq-answer-inner">
+                <p>Ya, sesuai asas kerahasiaan profesi konselor. Informasi tidak dibagikan kepada teman, guru lain, maupun pihak luar tanpa izinmu, kecuali jika ada kondisi darurat yang mengancam keselamatan jiwa.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" id="faq-q-2" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Apakah datang ke Ruang BK berarti saya siswa bermasalah?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-panel-2" role="region" aria-labelledby="faq-q-2" aria-hidden="true">
+              <div class="faq-answer-inner">
+                <p>Sama sekali tidak. Ruang BK terbuka untuk semua siswa, baik untuk diskusi jurusan kuliah, strategi belajar, pengembangan diri, maupun sekadar tempat aman bercerita saat sedang lelah.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" id="faq-q-3" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Apakah orang tua atau wali kelas akan langsung diberi tahu?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-panel-3" role="region" aria-labelledby="faq-q-3" aria-hidden="true">
+              <div class="faq-answer-inner">
+                <p>Tidak. Konselor tidak menghubungi orang tua atau wali kelas secara sepihak. Jika memang diperlukan kolaborasi dengan orang tua demi kebaikanmu, konselor akan berdiskusi dan meminta persetujuanmu terlebih dahulu.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" id="faq-q-4" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>Bolehkah saya bercerita secara anonim dulu?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-panel-4" role="region" aria-labelledby="faq-q-4" aria-hidden="true">
+              <div class="faq-answer-inner">
+                <p>Boleh. Aktifkan saja tombol <strong>Amplop Tertutup (Mode Anonim)</strong> di formulir atas, lalu simpan kode tiket yang muncul sebagai referensi komunikasimu.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" id="faq-q-5" aria-expanded="false" aria-controls="faq-panel-5">
+              <span>Apakah layanan konseling BK ini berbayar?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="faq-panel-5" role="region" aria-labelledby="faq-q-5" aria-hidden="true">
+              <div class="faq-answer-inner">
+                <p>Seluruh layanan di Ruang Sahabat BK sepenuhnya <strong>gratis</strong> bagi seluruh siswa dan orang tua/wali siswa.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="bantuan" class="section-emergency">
+      <div class="container">
+        <div class="emergency-top">
+          <span class="section-kicker-light">04 / Bantuan Cepat &amp; Darurat</span>
+          <h2>Butuh dukungan segera di luar jam sekolah?</h2>
+          <p>Jika kamu atau temanmu sedang berada di situasi krisis atau merasa tidak aman, hubungi layanan resmi berikut:</p>
+        </div>
+
+        <div class="emergency-grid">
+          <a href="tel:119" class="emergency-tile">
+            <span class="emergency-num">119</span>
+            <div>
+              <h3>SEJIWA Kemenkes RI (ext. 8)</h3>
+              <p>Layanan konseling psikologi nasional untuk dukungan kesehatan mental.</p>
+            </div>
+            <span class="tile-cta">Telepon 119</span>
+          </a>
+
+          <a href="tel:112" class="emergency-tile">
+            <span class="emergency-num">112</span>
+            <div>
+              <h3>Layanan Darurat Nasional</h3>
+              <p>Nomor panggilan darurat bebas pulsa 24 jam di seluruh Indonesia.</p>
+            </div>
+            <span class="tile-cta">Telepon 112</span>
+          </a>
+
+          <div class="emergency-tile emergency-tile-school">
+            <span class="emergency-num">BK</span>
+            <div>
+              <h3>Ruang BK Sekolah</h3>
+              <p>Gedung Utama Lt. 1 (Senin–Jumat, 08.00–14.30 WIB).</p>
+            </div>
+            <button type="button" class="btn btn-cream btn-sm" id="urgentFormBtn">Ajukan Sesi Prioritas</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-shell">
+        <div class="footer-inner">
+          <div>
+            <span class="wordmark-title">Ruang Sahabat<em>.</em></span>
+            <p class="footer-note">Proyek Tugas Web · Kelompok 3 Mahasiswa.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Navigasi Footer">
+            <a href="index.html">Beranda</a>
+            <a href="konseling.html">Konseling</a>
+            <a href="artikel.html">Pustaka</a>
+            <a href="tentang.html">Tentang Kami</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; <span id="currentYear"></span> Ruang Sahabat BK · Proyek Mahasiswa</span>
+          <span>Asas Kerahasiaan BK · Gratis bagi Siswa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-ticket">
+      <div class="modal-ticket-top">
+        <span class="section-kicker">Tiket Konseling Tercatat</span>
+        <h3 id="modalTitle">Pesanmu sudah kami simpan.</h3>
+        <p class="modal-sub">Tunjukkan atau simpan kode tiket berikut sebagai bukti pengajuanmu:</p>
+
+        <div class="ticket-code-strip">
+          <strong id="modalTicketCode">BK-0000</strong>
+          <button type="button" class="btn btn-outline btn-sm" id="copyTicketBtn">Salin Kode</button>
+        </div>
+      </div>
+
+      <div class="ticket-perforation" aria-hidden="true"></div>
+
+      <div class="modal-ticket-bottom">
+        <dl class="modal-summary" id="modalSummary"></dl>
+        <div class="modal-ticket-actions">
+          <button type="button" class="btn btn-outline btn-full" id="printTicketBtn">Cetak / Simpan PDF</button>
+          <button type="button" class="btn btn-primary btn-full" id="closeModalBtn">Mengerti &amp; Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/search.js" defer></script>
+</body>
+</html>

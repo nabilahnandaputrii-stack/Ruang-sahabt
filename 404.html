@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="description" content="Halaman tidak ditemukan di Ruang Sahabat BK. Kembali ke Beranda, jadwal Konseling, atau Pustaka Panduan." />
+  <meta name="theme-color" content="#1b8a78" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f2d29" media="(prefers-color-scheme: dark)" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Halaman Tidak Ditemukan | Ruang Sahabat BK</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg" />
+  <script src="js/theme-init.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="Ruang Sahabat BK Beranda">
+        <span class="wordmark-title">Ruang Sahabat<em>.</em></span>
+        <span class="wordmark-tag">BK / RAHASIA</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="index.html">Beranda</a>
+        <a href="konseling.html">Konseling</a>
+        <a href="artikel.html">Pustaka</a>
+        <a href="tentang.html">Tentang Kami</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="search-trigger"
+          id="searchToggle"
+          aria-label="Buka panel pencarian"
+          aria-expanded="false"
+          title="Cari panduan atau layanan (/)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <span class="search-trigger-label">Cari</span>
+        </button>
+
+        <button
+          type="button"
+          class="theme-pill"
+          id="themeToggle"
+          aria-label="Ganti tema Pagi atau Malam"
+          title="Ganti tema Pagi / Malam"
+        >
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span class="theme-label" id="themeLabel">Malam</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span class="menu-bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="not-found-section">
+      <div class="container not-found-inner">
+        <span class="section-kicker">404 / Halaman Tidak Ditemukan</span>
+        <h1 class="hero-headline">
+          Halaman yang kamu tuju <em>tidak ada di sini.</em>
+        </h1>
+        <p class="hero-lead">
+          Tautan mungkin sudah berpindah atau salah ketik. Kamu bisa kembali ke Beranda, membuka formulir Konseling, atau memakai tombol Cari di atas.
+        </p>
+        <div class="hero-cta-row">
+          <a href="index.html" class="btn btn-primary">Kembali ke Beranda</a>
+          <a href="konseling.html#janji-temu" class="btn btn-outline">Buka Halaman Konseling</a>
+          <a href="artikel.html" class="text-link">Buka Pustaka Panduan</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-shell">
+        <div class="footer-inner">
+          <div>
+            <span class="wordmark-title">Ruang Sahabat<em>.</em></span>
+            <p class="footer-note">Proyek Tugas Web · Kelompok 3 Mahasiswa.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Navigasi Footer">
+            <a href="index.html">Beranda</a>
+            <a href="konseling.html">Konseling</a>
+            <a href="artikel.html">Pustaka</a>
+            <a href="tentang.html">Tentang Kami</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; <span id="currentYear"></span> Ruang Sahabat BK · Proyek Mahasiswa</span>
+          <span>Asas Kerahasiaan BK · Gratis bagi Siswa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/search.js" defer></script>
+</body>
+</html>
